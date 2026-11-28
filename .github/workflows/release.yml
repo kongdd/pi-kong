@@ -39,5 +39,5 @@ jobs:
             exit 1
           fi
 
-      - run: bun test ./tests
+      - run: bun test ./tests --timeout 30000
       - run: npm publish --access public

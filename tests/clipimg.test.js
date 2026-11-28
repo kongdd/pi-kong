@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { chmodSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterAll as after, test } from "bun:test";
+import { after, test } from "node:test";
 
 const dir = mkdtempSync(join(tmpdir(), "clipimg-test-"));
 const png = Buffer.from("89504e470d0a1a0a010203", "hex");

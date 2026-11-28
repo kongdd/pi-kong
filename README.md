@@ -1,7 +1,7 @@
-# pi-kong
+# pi-kongdd
 
-[![CI](https://github.com/kongdd/pi-kong/actions/workflows/friday-ci.yml/badge.svg)](https://github.com/kongdd/pi-kong/actions/workflows/friday-ci.yml)
-[![codecov](https://codecov.io/gh/kongdd/pi-kong/graph/badge.svg)](https://codecov.io/gh/kongdd/pi-kong)
+[![CI](https://github.com/kongdd/pi-kongdd/actions/workflows/friday-ci.yml/badge.svg)](https://github.com/kongdd/pi-kongdd/actions/workflows/friday-ci.yml)
+[![codecov](https://codecov.io/gh/kongdd/pi-kongdd/graph/badge.svg)](https://codecov.io/gh/kongdd/pi-kongdd)
 
 个人 Pi 扩展包，包含额度状态、剪贴板图片、上下文状态栏、VS Code 上下文、RTK 命令改写、简短回复和 token 速度统计。
 
@@ -10,12 +10,12 @@
 本地开发时先安装依赖，再注册包：
 
 ```sh
-cd /path/to/pi-kong
+cd /path/to/pi-kongdd
 npm install --omit=peer
-pi install /path/to/pi-kong
+pi install /path/to/pi-kongdd
 ```
 
-发布到 npm 后可使用 `pi install npm:@kongdd/pi-kong`。包内扩展默认全部启用，可通过 `pi config` 单独禁用。剪贴板图片保存在 Pi 配置目录的 `media/clipboard_image/` 下。
+发布到 npm 后可使用 `pi install npm:pi-kongdd`。包内扩展默认全部启用，可通过 `pi config` 单独禁用。剪贴板图片保存在 Pi 配置目录的 `media/clipboard_image/` 下。
 
 运行 `npm test` 可检查包内容和额度状态栏；测试需要支持直接运行 TypeScript 的 Node.js（22.18 或更新版本）。
 

@@ -1,6 +1,6 @@
 // Pi companion extension for "VSCode Pi Agent Bridge".
 //
-// Included in the pi-kong package.
+// Included in the pi-kongdd package.
 //
 // Talks to the VSCode extension over a loopback socket. VSCode owns the server
 // and exports its port via PI_VSCODE_PORT into the terminal env; we dial it.

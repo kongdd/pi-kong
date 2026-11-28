@@ -1,5 +1,5 @@
 {
-  "name": "@kongdd/pi-kong",
+  "name": "pi-kongdd",
   "version": "0.1.0",
   "description": "Personal extensions for Pi coding agent",
   "type": "module",

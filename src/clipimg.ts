@@ -90,7 +90,13 @@ class Thumbnails {
   private imageId = allocateImageId();
   private cache?: { width: number; protocol: string | null; lines: string[] };
 
-  constructor(private images: Shot[], private theme: Theme) {}
+  private images: Shot[];
+  private theme: Theme;
+
+  constructor(images: Shot[], theme: Theme) {
+    this.images = images;
+    this.theme = theme;
+  }
 
   invalidate() {
     this.cache = undefined;

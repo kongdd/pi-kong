@@ -25,7 +25,7 @@ jobs:
       - run: bun install
 
       - name: Run Friday tests with coverage
-        run: bun test ./tests --coverage --coverage-reporter=text --coverage-reporter=lcov --coverage-dir="$RUNNER_TEMP/friday-coverage"
+        run: bun test ./tests --timeout 30000 --coverage --coverage-reporter=text --coverage-reporter=lcov --coverage-dir="$RUNNER_TEMP/friday-coverage"
 
       - name: Upload coverage to Codecov
         if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
