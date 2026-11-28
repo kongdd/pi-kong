@@ -1,5 +1,8 @@
 # pi-kong
 
+[![CI](https://github.com/kongdd/pi-kong/actions/workflows/friday-ci.yml/badge.svg)](https://github.com/kongdd/pi-kong/actions/workflows/friday-ci.yml)
+[![codecov](https://codecov.io/gh/kongdd/pi-kong/graph/badge.svg)](https://codecov.io/gh/kongdd/pi-kong)
+
 个人 Pi 扩展包，包含额度状态、剪贴板图片、上下文状态栏、VS Code 上下文、RTK 命令改写、简短回复和 token 速度统计。
 
 ## 安装
