@@ -54,7 +54,7 @@ test("registers only in TUI and manages branch updates", () => {
   assert.equal(state.disposed, true);
 });
 
-test("renders accumulated usage, latest cache hit, subscription and session details", (t) => {
+test("renders accumulated usage, latest cache hit and cost without a subscription label", (t) => {
   const home = process.env.HOME;
   process.env.HOME = tmpdir();
   t.after(() => {
@@ -70,8 +70,7 @@ test("renders accumulated usage, latest cache hit, subscription and session deta
   ];
   const lines = state.create().render(120);
   assert.equal(lines[0], `~${sep}project (main) • session`);
-  assert.match(lines[1], /↑2\.0k ↓500 R4\.0k W1\.0k CH50\.0% \$0\.015 \(sub\) 10k\/200k/);
-  assert.match(lines[1], /\(provider\) model • thinking off$/);
+  assert.match(lines[1], /↑2\.0k ↓500 R4\.0k W1\.0k CH50\.0% \$0\.015 10k\/200k\s+model • thinking off$/);
 });
 
 test("handles unknown context, thresholds, auto routing and sorted statuses", () => {

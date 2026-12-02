@@ -65,12 +65,7 @@ export default function contextFooter(pi: ExtensionAPI): void {
             (read || write) && cacheHit !== undefined && `CH${cacheHit.toFixed(1)}%`,
           ].filter(Boolean);
 
-          const subscription = ctx.model
-            ? ctx.modelRegistry.isUsingOAuth(ctx.model)
-            : false;
-          if (cost || subscription) {
-            stats.push(`$${cost.toFixed(3)}${subscription ? " (sub)" : ""}`);
-          }
+          if (cost) stats.push(`$${cost.toFixed(3)}`);
 
           const usage = ctx.getContextUsage();
           const used = usage?.tokens == null ? "?" : formatTokens(usage.tokens);
@@ -92,8 +87,6 @@ export default function contextFooter(pi: ExtensionAPI): void {
             : model;
           if (isAuto) {
             right = statuses.get("auto-model") ?? "auto-model: 待路由";
-          } else if (footer.getAvailableProviderCount() > 1 && ctx.model) {
-            right = `(${ctx.model.provider}) ${right}`;
           }
 
           if (visibleWidth(left) > width) left = truncateToWidth(left, width, "...");
